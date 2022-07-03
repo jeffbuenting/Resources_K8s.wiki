@@ -14,3 +14,11 @@ Installation
     update-crypto-policies --set DEFAULT:SHA1   
     reboot
   ```
+  - install K3s
+  ```curl -sfL https://get.k3s.io | sh -s - --docker --disable=traefik --write-kubeconfig-mode=644```   
+
+## Troubleshooting
+  - The connection to the server localhost:8080 was refused - did you specify the right host or port?
+    - https://devops.stackexchange.com/questions/16013/k3s-the-connection-to-the-server-localhost8080-was-refused-did-you-specify-t   
+    - chmod should be 644 for kube/config
+
