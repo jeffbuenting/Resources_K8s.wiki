@@ -6,7 +6,7 @@ Installation
 
 
 
-  - Note: K3s currently has is using a depricated encryption method SHA1.  Need to enable this in order to correctly install or will get a GPG check failed error.  https://github.com/k3s-io/k3s/issues/5588   
+  - Note: K3s currently has is using a depricated encryption method SHA1.  Need to enable this in order to correctly install or will get a GPG check failed error.  https://github.com/k3s-io/k3s/issues/5588   .  Good news is this can be changed back after if desired.
   ``` 
     update-crypto-policies --set DEFAULT:SHA1   
     reboot
