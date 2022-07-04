@@ -37,4 +37,14 @@ Installation
   - (do we need to do this to make k3s work?) The connection to the server localhost:8080 was refused - did you specify the right host or port?
     - https://devops.stackexchange.com/questions/16013/k3s-the-connection-to-the-server-localhost8080-was-refused-did-you-specify-t   
     - chmod should be 644 for kube/config
+    - Links:    
+      - https://devops.stackexchange.com/questions/16013/k3s-the-connection-to-the-server-localhost8080-was-refused-did-you-specify-t   
+      - https://www.thegeekdiary.com/troubleshooting-kubectl-error-the-connection-to-the-server-x-x-x-x6443-was-refused-did-you-specify-the-right-host-or-port/   
+      - https://pet2cattle.com/2020/12/k3s-installation-raspberry    
+      -
+
+  - cgroups for docker doesn't match cgroups for k3s
+    - https://stackoverflow.com/questions/45708175/kubelet-failed-with-kubelet-cgroup-driver-cgroupfs-is-different-from-docker-c   
+    - https://codehunter.cc/a/kubernetes/kubelet-failed-with-kubelet-cgroup-driver-cgroupfs-is-different-from-docker-cgroup-driver-systemd
+    - 
 
