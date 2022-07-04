@@ -30,7 +30,7 @@ Installation
     update-crypto-policies --set DEFAULT:SHA1   
     reboot
   ```
-  - install K3s
+  - install K3s   
   ```curl -sfL https://get.k3s.io | sh -s - --docker --disable=traefik --write-kubeconfig-mode=644```   
 
 ## Troubleshooting
