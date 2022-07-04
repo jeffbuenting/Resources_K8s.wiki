@@ -21,7 +21,7 @@ Installation
       sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
       ```
     - Install Docker Engine   
-      ```sudo yum install docker-ce docker-ce-cli containerd.io docker-compose-plugin```   
+      ```sudo yum install docker-ce docker-ce-cli containerd.io docker-compose-plugin --allowerasing```   
 
     - start docker and configure it to start automatically
       ```
