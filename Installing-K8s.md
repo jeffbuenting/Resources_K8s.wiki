@@ -36,6 +36,12 @@ Installation
   
   ```curl -sfL https://get.k3s.io | sh -s - --docker --disable=traefik --write-kubeconfig-mode=644```   
 
+  - Check status
+    ```systemctl status k3s```
+
+  - more than likely the service will fail.  take a look at the log and you may need to fix the cgroup driver.  (See troubleshooting section)
+    ```journalctl -u k3s```
+
 ## Troubleshooting
   - (do we need to do this to make k3s work?) The connection to the server localhost:8080 was refused - did you specify the right host or port?
     - https://devops.stackexchange.com/questions/16013/k3s-the-connection-to-the-server-localhost8080-was-refused-did-you-specify-t   
@@ -49,5 +55,5 @@ Installation
   - cgroups for docker doesn't match cgroups for k3s
     - https://stackoverflow.com/questions/45708175/kubelet-failed-with-kubelet-cgroup-driver-cgroupfs-is-different-from-docker-c   
     - https://codehunter.cc/a/kubernetes/kubelet-failed-with-kubelet-cgroup-driver-cgroupfs-is-different-from-docker-cgroup-driver-systemd
-    - 
+    - in my case I set docker to use cpgroupfs driver
 
