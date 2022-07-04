@@ -1,6 +1,9 @@
 List of terms associated with Kubernetes:
 
-  - **Container** : virtualized environment that runs a single application
+  - **Container** : virtualized environment that runs a single application   
+  - **Controller** : 
+    - Kubernetes resource to manage other resources.   
+    - uses the K8s API to watch pods status / desired state and repairs as needed.
   - **Deployments** : manage Pods
   - **Pod** : 
     - run containers.  Normally runs only one container but it can run multiple.
