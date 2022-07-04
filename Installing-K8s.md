@@ -7,12 +7,22 @@ Installation
 # Install Docker
   - docker does not support RHEL on anything other than an IBM, so use the CENTOS install method
     https://docs.docker.com/engine/install/centos/   
-  - start docker and configure it to start automatically
-  ```
-    sudo systemctl start docker
-    sudo systemctl enable docker.service
-    sudo systemctl enable containerd.service
-  ```
+    - Set up Repo
+      ```
+      sudo yum install -y yum-utils
+      sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
+      ```
+    - Install Docker Engine
+      ```sudo yum install docker-ce docker-ce-cli containerd.io docker-compose-plugin```   
+
+    - start docker and configure it to start automatically
+      ```
+      sudo systemctl start docker
+      sudo systemctl enable docker.service
+      sudo systemctl enable containerd.service
+      ```
+    - Verify Docker is working
+      ```sudo docker run hello-world```
 
 # Install K3s
   - Note: K3s currently has is using a depricated encryption method SHA1.  Need to enable this in order to correctly install or will get a GPG check failed error.  https://github.com/k3s-io/k3s/issues/5588   
