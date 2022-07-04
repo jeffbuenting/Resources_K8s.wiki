@@ -1,8 +1,8 @@
 Installation
 
 # Install RHEL
-  - Update RHEL   
-    ```sudo yum check-update```
+  - Update RHEL (you will need to register first)    
+    ```sudo yum update```
 
 # Install Docker
   - docker does not support RHEL on anything other than an IBM, so use the CENTOS install method
