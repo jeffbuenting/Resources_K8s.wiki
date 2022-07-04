@@ -55,5 +55,16 @@ Installation
   - cgroups for docker doesn't match cgroups for k3s
     - https://stackoverflow.com/questions/45708175/kubelet-failed-with-kubelet-cgroup-driver-cgroupfs-is-different-from-docker-c   
     - https://codehunter.cc/a/kubernetes/kubelet-failed-with-kubelet-cgroup-driver-cgroupfs-is-different-from-docker-cgroup-driver-systemd
-    - in my case I set docker to use cpgroupfs driver
+    - in my case I set docker to use cpgroupfs driver   
+      - /etc/docker/daemon.json did not exist so I created it
+        ```touch /etc/docker/daemon.json```   
+      - entered this in the file
+        ```
+          {
+            "exec-opts": ["native.cgroupdriver=cgroupfs"]
+          }
+        ```
+
+
+
 
