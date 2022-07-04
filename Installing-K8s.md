@@ -41,6 +41,8 @@ Installation
 
   - more than likely the service will fail.  take a look at the log and you may need to fix the cgroup driver.  (See troubleshooting section)
     ```journalctl -u k3s```
+  - if you had to make changes to the cgroup you need to either reboot or restart the k3 service
+    ```systemctl restart k3s```
 
 ## Troubleshooting
   - (do we need to do this to make k3s work?) The connection to the server localhost:8080 was refused - did you specify the right host or port?
