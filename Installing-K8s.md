@@ -64,6 +64,11 @@ Installation
             "exec-opts": ["native.cgroupdriver=cgroupfs"]
           }
         ```
+      - restart docker
+        ```
+           sudo systemctl daemon-reload
+           sudo systemctl restart docker
+        ```
 
 
 
