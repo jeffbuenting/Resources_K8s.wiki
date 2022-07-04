@@ -36,12 +36,12 @@ Installation
   
   ```curl -sfL https://get.k3s.io | sh -s - --docker --disable=traefik --write-kubeconfig-mode=644```   
 
-  - Check status
+  - Check status   
     ```systemctl status k3s```
 
-  - more than likely the service will fail.  take a look at the log and you may need to fix the cgroup driver.  (See troubleshooting section)
+  - more than likely the service will fail.  take a look at the log and you may need to fix the cgroup driver.  (See troubleshooting section)   
     ```journalctl -u k3s```
-  - if you had to make changes to the cgroup you need to either reboot or restart the k3 service
+  - if you had to make changes to the cgroup you need to either reboot or restart the k3 service   
     ```systemctl restart k3s```
 
 ## Troubleshooting
