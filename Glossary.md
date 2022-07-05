@@ -2,6 +2,7 @@ List of terms associated with Kubernetes:
 
   - **ConfigMap** : 
     - storage unit for data that can be loaded into a Pod.
+    - similar to secrets.
   - **Container** : virtualized environment that runs a single application   
   - **Controller** : 
     - Kubernetes resource to manage other resources.   
@@ -19,6 +20,10 @@ List of terms associated with Kubernetes:
     - Can communicate with other pods even if they run on other nodes.
   - **Node** : single kubernetes server
   - **Secret** : 
+    - access the same way as configmaps
+    - stores sensitive data.
+    - stored in memory not on disk in Pod.  and only sent to Pods that need them.
+    - 
   - **Service** : 
     - resources that support routing traffic between pods, into pods from the outside, and from pods to external systems
     - labels are used to link service to Pod.
