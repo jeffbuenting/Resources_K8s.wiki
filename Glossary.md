@@ -1,5 +1,7 @@
 List of terms associated with Kubernetes:
 
+  - **ConfigMap** : 
+    - storage unit for data that can be loaded into a Pod.
   - **Container** : virtualized environment that runs a single application   
   - **Controller** : 
     - Kubernetes resource to manage other resources.   
@@ -16,6 +18,7 @@ List of terms associated with Kubernetes:
     - It is a unit of compute that runs on a single node in a cluster.  
     - Can communicate with other pods even if they run on other nodes.
   - **Node** : single kubernetes server
+  - **Secret** : 
   - **Service** : 
     - resources that support routing traffic between pods, into pods from the outside, and from pods to external systems
     - labels are used to link service to Pod.
@@ -29,9 +32,18 @@ List of terms associated with Kubernetes:
       - **LoadBalancer**:
         - distributes traffic to Pods with same Label selector on different nodes.
         - Requires external load balancer when using a K8s cluster.
+      - **Namespaces** : 
+        - resource that can group other resources
+        - way to logically partition a Kubernetes cluster
       - **NodePort**:
         - every node in the cluster listens on the port specified in the service and sends traffic to the target port on the Pod
         - requires a different port for each service
-        - nodes need to be publicly accessable.
+        - nodes need to be publicly accessible.
         - typically not used in production
+    - **ExternalNameServices**:
+      - maps local names in your application Pods to DNS FQDN for external resources.
+      - utilizes CNAMES in DNS
+    - **headless Services** : 
+      - clusterIP service type but without a label selector so they will never match a Pod
+      - routes to IP rather than domain name
 
