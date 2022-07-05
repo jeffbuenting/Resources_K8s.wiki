@@ -28,3 +28,10 @@ List of terms associated with Kubernetes:
         - does not expose service to outside
       - LoadBalancer:
         - distributes traffic to Pods with same Label selector on different nodes.
+        - Requires external load balancer when using a K8s cluster.
+      - NodePort:
+        - every node in the cluster listens on the port specified in the service and sends traffic to the target port on the Pod
+        - requires a different port for each service
+        - nodes need to be publicly accessable.
+        - typically not used in production
+
