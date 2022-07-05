@@ -16,3 +16,15 @@ List of terms associated with Kubernetes:
     - It is a unit of compute that runs on a single node in a cluster.  
     - Can communicate with other pods even if they run on other nodes.
   - **Node** : single kubernetes server
+  - **Service** : 
+    - resources that support routing traffic between pods, into pods from the outside, and from pods to external systems
+    - labels are used to link service to Pod.
+    - built in DNS maps service to IP for discovery
+    - Types:
+      - ClusterIP:
+        - default type
+        - cluster wide IP that Pods on any node can acces
+        - only works within cluster 
+        - does not expose service to outside
+      - LoadBalancer:
+        - distributes traffic to Pods with same Label selector on different nodes.
