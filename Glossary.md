@@ -21,15 +21,15 @@ List of terms associated with Kubernetes:
     - labels are used to link service to Pod.
     - built in DNS maps service to IP for discovery
     - Types:
-      - ClusterIP:
+      - **ClusterIP**:
         - default type
         - cluster wide IP that Pods on any node can acces
         - only works within cluster 
         - does not expose service to outside
-      - LoadBalancer:
+      - **LoadBalancer**:
         - distributes traffic to Pods with same Label selector on different nodes.
         - Requires external load balancer when using a K8s cluster.
-      - NodePort:
+      - **NodePort**:
         - every node in the cluster listens on the port specified in the service and sends traffic to the target port on the Pod
         - requires a different port for each service
         - nodes need to be publicly accessable.
