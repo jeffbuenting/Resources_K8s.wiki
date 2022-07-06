@@ -14,6 +14,12 @@ List of terms associated with Kubernetes:
     - key value pair like tags in AWS.
     - loosely couples resources.
     - can be applied during creation or removed / applied later
+  - **PersistentVolume (PV)** :
+    - cluster-wide storage
+    - usually on external distributed storage
+    - exist in cluster as available storage unit.
+  - **PersistentVolumeClaim (PCV)** : 
+    - _storage abstraction for the application._
   - **Pod** : 
     - _Pods abstract the computer layer._
     - It is a unit of compute that runs on a single node in a cluster.  
