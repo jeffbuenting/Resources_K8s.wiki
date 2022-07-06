@@ -15,8 +15,9 @@ List of terms associated with Kubernetes:
     - loosely couples resources.
     - can be applied during creation or removed / applied later
   - **Pod** : 
-    - run containers.  Normally runs only one container but it can run multiple.
+    - _Pods abstract the computer layer._
     - It is a unit of compute that runs on a single node in a cluster.  
+    - run containers.  Normally runs only one container but it can run multiple.
     - Can communicate with other pods even if they run on other nodes.
   - **Node** : single kubernetes server
   - **Secret** : 
@@ -25,6 +26,7 @@ List of terms associated with Kubernetes:
     - stored in memory not on disk in Pod.  and only sent to Pods that need them.
     - 
   - **Service** : 
+    - _Services abstract the Network Layer_
     - resources that support routing traffic between pods, into pods from the outside, and from pods to external systems
     - labels are used to link service to Pod.
     - built in DNS maps service to IP for discovery
