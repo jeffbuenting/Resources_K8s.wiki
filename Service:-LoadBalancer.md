@@ -18,4 +18,6 @@
 - Links:
   - https://github.com/k3s-io/k3s/issues/1969   
   - https://rancher.com/docs/k3s/latest/en/networking/#service-load-balancer
+  - Description of the bug (may need to follow link at end for more info) : https://github.com/k3s-io/klipper-lb/issues/3  
+
 
