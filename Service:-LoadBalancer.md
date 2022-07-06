@@ -13,7 +13,7 @@
   - svclb uses the builtin serverlb Klipper loab balancer.  Which is very limited in use.  Once you move from learning to real clusters you more than likely need to disable Klipper and move to MetalLB, another virtual LB or an external LB.
   - so how to fix: 
     - delete the daemonset.apps resource.  This will also remove the pod   
-      ```kubectl delete deamon svclb-xxxxxxxx -n kube-system```
+      ```kubectl delete deamonset svclb-xxxxxxxx -n kube-system```
 
 - Links:
   - https://github.com/k3s-io/k3s/issues/1969   
