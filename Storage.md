@@ -26,7 +26,7 @@ PersistentVoluemes and PersistentVolumeClaims pair together to accomplish this.
 
 #### Dynamic
 - volume created by yaml   
-- based on **Storage Classes**   
+- based on Storage Classes 
   - 
 #### Binding
 - Users create a PVC with specific requirements ( size, type, speed, etc ).
