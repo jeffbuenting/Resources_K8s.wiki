@@ -56,3 +56,5 @@ https://www.phillipsj.net/posts/k3s-enable-nfs-storage/
 - K8s uses storage provisioners to communicate with the storage devices
 - using the Helm Controller to install NFS Provisioner
   - copy the helm chart manifest from this repos storage folder to _/var/lib/rancher/k3s/server/manifes/nfs.yaml_ (or wherever your k8s manifests are located)
+- after a few minutes the new storageclass should show up    
+    ```kubectl get storageclass```
