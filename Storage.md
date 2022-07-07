@@ -24,7 +24,9 @@ PersistentVoluemes and PersistentVolumeClaims pair together to accomplish this.
 #### Static
 - manually created and waiting to be used
 
-#### Dynamic volume created by yaml   based on Storage Classes 
+#### Dynamic 
+- volume created by yaml   
+- based on Storage Classes 
 
 
 #### Binding
