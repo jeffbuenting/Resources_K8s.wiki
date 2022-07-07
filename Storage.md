@@ -2,6 +2,10 @@
 ## Overview
 https://kubernetes.io/docs/concepts/storage/persistent-volumes/  
 
+K8s uses storage provisioners (plugins) to communicate with storage.  you will probably need to install the one for your protocol/device.
+
+### Important Terms
+
 Container => 
   - file system within container.
 
@@ -43,3 +47,12 @@ PersistentVoluemes and PersistentVolumeClaims pair together to accomplish this.
 ## Storage object in use Protection
 - prevents deletion by cluster if PV is in use or bound
 - deleting the storage will not take place immediately.  It will delay until the PV is unbound.
+
+# Configuring NFS Storage
+https://www.phillipsj.net/posts/k3s-enable-nfs-storage/
+
+## Install NFS on linux distro
+## Deploy NFS Provisioner (which also creates a storage class)
+- K8s uses storage provisioners to communicate with the storage devices
+- using the Helm Controller to install NFS Provisioner
+  - copy the helm chart manifest from this repos storage folder to _/var/lib/rancher/k3s/server/manifes/nfs.yaml_ (or wherever your k8s manifests are located)
