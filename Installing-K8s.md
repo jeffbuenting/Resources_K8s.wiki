@@ -49,7 +49,7 @@ Installation
     - Need to point kubectl to the correct config that is for your cluster.  when working on the server copy the created yml to your .kube/config file.
        ```
          mkdir .kube
-         cp /etc/rancher/k3s/k3s.yaml
+         cp /etc/rancher/k3s/k3s.yaml .kube/config
          chmod 644 .kube/config
          export KUBECONFIG=.kube/config
        ```
