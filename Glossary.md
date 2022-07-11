@@ -8,7 +8,7 @@ List of terms associated with Kubernetes:
     - Kubernetes resource to manage other resources.   
     - uses the K8s API to watch the system's status / desired state and repairs as needed.
   - **Deployments** : 
-    - (Controller) manage Pods
+    - (Controller) manage Repicasets which manage Pods.
     - K8s creates Deployments, Deployments create pods   
   - **Label** : 
     - key value pair like tags in AWS.
@@ -26,6 +26,9 @@ List of terms associated with Kubernetes:
     - run containers.  Normally runs only one container but it can run multiple.
     - Can communicate with other pods even if they run on other nodes.
   - **Node** : single kubernetes server
+  - **RepicaSet** : 
+    - controller that manages Pods for Deployments
+
   - **Secret** : 
     - access the same way as configmaps
     - stores sensitive data.
