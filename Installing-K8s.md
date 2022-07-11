@@ -44,6 +44,21 @@ Installation
   - if you had to make changes to the cgroup you need to either reboot or restart the k3 service   
     ```systemctl restart k3s```
 
+# Install kubectl
+  - download and configure kubectl   
+  ```
+    curl -LO https://dl.k8s.io/release/v1.24.0/bin/linux/amd64/kubectl
+    chmod +x ./kubectl
+  ```
+  - Remember the config
+  ```
+    mkdir .kube
+    cp /etc/rancher/k3s/k3s.yaml .kube/config
+    chmod 644 .kube/config
+    export KUBECONFIG=.kube/config
+  ```
+    
+
 ## Troubleshooting
   - The connection to the server localhost:8080 was refused - did you specify the right host or port?
     - Need to point kubectl to the correct config that is for your cluster.  when working on the server copy the created yml to your .kube/config file.
