@@ -59,3 +59,18 @@ https://www.phillipsj.net/posts/k3s-enable-nfs-storage/
   - **Note**: the nfspath needs to be the exact path as listed with ```showmount --exports [server]```
 - after a few minutes the new storageclass should show up    
     ```kubectl get storageclass```
+
+- now all you need to use it is include the following in your application yaml  
+  ```
+    apiVersion: v1
+    kind: PersistentVolumeClaim
+    metadata:
+      name: nfsclaim
+    spec:
+      accessModes:
+        - ReadWriteOnce
+      storageClassName: nfs
+      resources:
+        requests:
+          storage: 100Mi
+  ```
