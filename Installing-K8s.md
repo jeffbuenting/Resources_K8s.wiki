@@ -45,10 +45,18 @@ Installation
     ```systemctl restart k3s```
 
 ## Troubleshooting
-  - (do we need to do this to make k3s work?) The connection to the server localhost:8080 was refused - did you specify the right host or port?
-    - https://devops.stackexchange.com/questions/16013/k3s-the-connection-to-the-server-localhost8080-was-refused-did-you-specify-t   
-    - chmod should be 644 for kube/config
+  - The connection to the server localhost:8080 was refused - did you specify the right host or port?
+    - Need to point kubectl to the correct config that is for your cluster.  when working on the server copy the created yml to your .kube/config file.
+       ```
+         mkdir .kube
+         cp /etc/rancher/k3s/k3s.yaml
+         chmod 644 .kube/config
+         export KUBECONFIG=.kube/config
+       ```
+    - kubectl should work now
+
     - Links:    
+      - https://k3s.io/
       - https://devops.stackexchange.com/questions/16013/k3s-the-connection-to-the-server-localhost8080-was-refused-did-you-specify-t   
       - https://www.thegeekdiary.com/troubleshooting-kubectl-error-the-connection-to-the-server-x-x-x-x6443-was-refused-did-you-specify-the-right-host-or-port/   
       - https://pet2cattle.com/2020/12/k3s-installation-raspberry    
