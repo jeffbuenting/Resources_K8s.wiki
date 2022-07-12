@@ -3,7 +3,9 @@ List of terms associated with Kubernetes:
   - **ConfigMap** : 
     - storage unit for data that can be loaded into a Pod.
     - similar to secrets.
-  - **Container** : virtualized environment that runs a single application   
+  - **Container** : 
+    - virtualized environment that runs a single application   
+    - boundary around one or more processes
   - **Controller** : 
     - Kubernetes resource to manage other resources.   
     - uses the K8s API to watch the system's status / desired state and repairs as needed.
@@ -18,6 +20,7 @@ List of terms associated with Kubernetes:
     - key value pair like tags in AWS.
     - loosely couples resources.
     - can be applied during creation or removed / applied later
+  - **Node** : single kubernetes server
   - **PersistentVolume (PV)** :
     - cluster-wide storage
     - usually on external distributed storage
@@ -29,7 +32,7 @@ List of terms associated with Kubernetes:
     - It is a unit of compute that runs on a single node in a cluster.  
     - run containers.  Normally runs only one container but it can run multiple.
     - Can communicate with other pods even if they run on other nodes.
-  - **Node** : single kubernetes server
+    - boundary around one or more containers
   - **RepicaSet** : 
     - controller that manages Pods for Deployments
 
