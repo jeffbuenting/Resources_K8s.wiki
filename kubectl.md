@@ -1,3 +1,25 @@
+# Overview
+
+Kubectl (kube cutle) is how you interface with the Kubernetes cluster.  Best practice says run this from your workstaion
+
+# Installing
+## Windows
+https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/
+
+- install kubectl (```choco install kubernetes-cli```)
+- under your profile create the file .kube/config
+- copy the config from the cluster
+  - make sure the server IP address is an external IP.  not the local ip of 127.0.0.1
+- Set the env variable, KUBECONFIG, to point to this new config file
+
+
+# KUBECONFIG
+The KUBECONFIG environment variable should point to your config file that contains the contexts and cluster IP/certs.  
+
+- https://kubernetes.io/docs/tasks/access-application-cluster/configure-access-multiple-clusters/
+
+
+
 
 # Troubleshooting
 
