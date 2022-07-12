@@ -21,4 +21,6 @@ As stated Pods control containers.
 
   - **Ambassador Containers**
     - simplify outgoing connections from your app
+    - proxy container
+      - can do service discovery, load balancing, retries and encryption
   
