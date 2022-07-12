@@ -15,7 +15,14 @@ List of terms associated with Kubernetes:
     - Pod controller
   - **Deployments** : 
     - (Controller) manage Repicasets which manage Pods.
-    - K8s creates Deployments, Deployments create pods   
+    - K8s creates Deployments, Deployments create pods  
+
+  - **Job** : 
+    - Pod controller
+    - run Pod as batch job
+    - ideal for compute/IO intensive where you want to make sure process completes
+    - good for stateful apps where certain processes need to be run from time to time like backups and data sync
+ 
   - **Label** : 
     - key value pair like tags in AWS.
     - loosely couples resources.
