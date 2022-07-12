@@ -69,4 +69,10 @@ List of terms associated with Kubernetes:
     - **headless Services** : 
       - clusterIP service type but without a label selector so they will never match a Pod
       - routes to IP rather than domain name
+  - **StatefulSet** : 
+    - Pod Controller
+    - creates Pods with predictable names, individually accessable via DNS and started in order
+      - pods are built beginning at 0 and up to number required, when deleting the highest number is deleted first and deleted in reverse order.
+    - clustered apps good candidate
+
 
