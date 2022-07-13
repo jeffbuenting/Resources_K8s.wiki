@@ -9,6 +9,8 @@ List of terms associated with Kubernetes:
   - **Controller** : 
     - Kubernetes resource to manage other resources.   
     - uses the K8s API to watch the system's status / desired state and repairs as needed.
+  - **CronJob** : 
+    - Job that runs on schedule
   - **DaemonSet** : 
     - single replica of a Pod on every node in the cluster or subset of nodes.
     - common for infrastructure where you need data from every node 
@@ -42,7 +44,10 @@ List of terms associated with Kubernetes:
     - boundary around one or more containers
   - **RepicaSet** : 
     - controller that manages Pods for Deployments
-
+  - **Rollout** : 
+    - Deployment update
+    - new replicaset scaled up and and old scaled down to 0
+    - rollouts only happen when Pod spec is updated.  other updates can be handled with existing replicaset.
   - **Secret** : 
     - access the same way as configmaps
     - stores sensitive data.
