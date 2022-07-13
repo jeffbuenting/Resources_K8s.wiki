@@ -17,8 +17,13 @@ List of terms associated with Kubernetes:
     - Pod controller
   - **Deployments** : 
     - (Controller) manage Repicasets which manage Pods.
-    - K8s creates Deployments, Deployments create pods  
-
+    - K8s creates Deployments, Deployments create pods 
+    - _Strategies_ : 
+      - RollingUpdate : 
+        - new replicas scaled up old scaled down
+      - Recreate : 
+        - scales down old replicaset to 0 before bringing up new set 
+        - only use if two versions of app cannot coexist (DB Schema updates)
   - **Job** : 
     - Pod controller
     - run Pod as batch job
