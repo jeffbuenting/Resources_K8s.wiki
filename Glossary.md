@@ -24,6 +24,8 @@ List of terms associated with Kubernetes:
       - Recreate : 
         - scales down old replicaset to 0 before bringing up new set 
         - only use if two versions of app cannot coexist (DB Schema updates)
+  - **Helm** :  
+    - https://github.com/jeffbuenting/Resources_K8s/wiki/Helm
   - **Job** : 
     - Pod controller
     - run Pod as batch job
