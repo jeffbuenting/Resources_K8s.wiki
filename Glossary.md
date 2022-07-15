@@ -36,6 +36,10 @@ List of terms associated with Kubernetes:
     - key value pair like tags in AWS.
     - loosely couples resources.
     - can be applied during creation or removed / applied later
+  - **Namespaces** :  
+    - carve up cluster
+    - virtual boundaries 
+    - resources in one namespace cannot see resources in another namespace.  They can communicate via services but controllers only see what is in their namespace.
   - **Node** : single kubernetes server
   - **PersistentVolume (PV)** :
     - cluster-wide storage
