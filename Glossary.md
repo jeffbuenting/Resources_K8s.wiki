@@ -1,5 +1,7 @@
 List of terms associated with Kubernetes:
 
+  - **cgroup** : 
+    - Control group
   - **ConfigMap** : 
     - storage unit for data that can be loaded into a Pod.
     - similar to secrets.
