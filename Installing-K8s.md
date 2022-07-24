@@ -45,18 +45,7 @@ Installation
     ```systemctl restart k3s```
 
 # Install kubectl
-  - download and configure kubectl   
-  ```
-    curl -LO https://dl.k8s.io/release/v1.24.0/bin/linux/amd64/kubectl
-    chmod +x ./kubectl
-  ```
-  - Remember the config
-  ```
-    mkdir .kube
-    cp /etc/rancher/k3s/k3s.yaml .kube/config
-    chmod 644 .kube/config
-    export KUBECONFIG=.kube/config
-  ```
+- https://github.com/jeffbuenting/Resources_K8s/wiki/kubectl
     
 
 ## Troubleshooting
