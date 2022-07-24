@@ -12,13 +12,24 @@ https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/
   - make sure the server IP address is an external IP.  not the local ip of 127.0.0.1
 - Set the env variable, KUBECONFIG, to point to this new config file
 
-
+## Linux
+- download and configure kubectl
+  ```
+    curl -LO https://dl.k8s.io/release/v1.24.0/bin/linux/amd64/kubectl
+    chmod +x ./kubectl
+  ```
 # KUBECONFIG
 The KUBECONFIG environment variable should point to your config file that contains the contexts and cluster IP/certs.  
 
 - https://kubernetes.io/docs/tasks/access-application-cluster/configure-access-multiple-clusters/
 
-
+copy it to your profile.  This is on the kubernetes server but you can copy it to your windows or linux client as well.
+```  
+  mkdir .kube
+  cp /etc/rancher/k3s/k3s.yaml .kube/config
+  chmod 644 .kube/config
+  export KUBECONFIG=.kube/config
+```
 
 
 # Troubleshooting
