@@ -49,6 +49,12 @@ PersistentVoluemes and PersistentVolumeClaims pair together to accomplish this.
 - deleting the storage will not take place immediately.  It will delay until the PV is unbound.
 
 # Configuring NFS Storage
+Follow these instructions on installing the NFS Storage provider
+- https://github.com/kubernetes-sigs/nfs-subdir-external-provisioner
+
+
+OR
+
 https://www.phillipsj.net/posts/k3s-enable-nfs-storage/
 
 ## Install NFS on linux distro
